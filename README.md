@@ -10,6 +10,7 @@ It dynamically routes requests to the best available endpoint or to a local hand
 
 It is designed for distributed applications where load balancing and resource-aware routing are important.
 
+View it on PiPi: https://github.com/QKing-Official/distribapi
 
 ## Features
 
